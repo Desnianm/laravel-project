@@ -20,12 +20,12 @@
                 @foreach($students as $student)
                     <tr>
                         <td>{{ $loop->iteration }}</td>
-                        <td>{{ $student['nama'] }}</td>
-                        <td>{{ $student['kelas'] }}</td>
-                        <td>{{ $student['email'] }}</td>
-                        <td>{{ $student['alamat'] }}</td>
-                        <td>{{ $student['birthday'] }}</td>
-                        <td>{{ $student['gender'] }}</td>
+                        <td>{{ $student->nama }}</td>
+                        <td>{{ $student->classroom->name }}</td>
+                        <td>{{ $student->email }}</td>
+                        <td>{{ $student->alamat }}</td>
+                        <td>{{ $student->birthday }}</td>
+                        <td>{{ $student->gender }}</td>
                     </tr>
                 @endforeach
             </tbody>
