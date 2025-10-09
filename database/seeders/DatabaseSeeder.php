@@ -6,6 +6,9 @@ use App\Models\User;
 // use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use App\Models\Student;
 use App\Models\Guardian;
+use App\Models\Teacher;
+use App\Models\Subject;
+
 use Illuminate\Database\Seeder;
 
 class DatabaseSeeder extends Seeder
@@ -20,11 +23,15 @@ class DatabaseSeeder extends Seeder
         // Student::factory(15)->create();
 
         Guardian::factory(15)->create();
+        
 
 
         // User::factory()->create([
         //     'name' => 'Test User',
         //     'email' => 'test@example.com',
         // ]);
+        Teacher::factory(5)
+        ->hasSubjects(5) 
+        ->create();
     }
 }

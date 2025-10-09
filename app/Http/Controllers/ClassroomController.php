@@ -12,8 +12,10 @@ class ClassroomController extends Controller
     public function classroom()
     {
 
+         $classroom =  \App\Models\Classroom::all();
         return view('classroom', [
-            'title' => "Classroom",
+            'title' => 'Classroom', 
+            'classroom' => $classroom
         ]);
     }
 
