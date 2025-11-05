@@ -9,12 +9,13 @@ class ClassroomController extends Controller
     /**
      * Display a listing of the resource.
      */
-    public function classroom()
+        public function adminIndex()
     {
+        $classroom =  \App\Models\Classroom::all();
 
-         $classroom =  \App\Models\Classroom::all();
-        return view('classroom', [
-            'title' => 'Classroom', 
+        // Mengarah ke resources/views/admin/classroom.blade.php
+        return view('components.admin.classroom', [ 
+            'title' => 'Data Classroom (Admin)',
             'classroom' => $classroom
         ]);
     }

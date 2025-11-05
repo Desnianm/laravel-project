@@ -9,15 +9,17 @@ class SubjectController extends Controller
     /**
      * Display a listing of the resource.
      */
-    public function subject()
-    {
-        $subject =  \App\Models\Subject::all();
+public function index()
+{
+    $subjects = \App\Models\Subject::all();
 
-        return view('Subject', [
-            'title' => "Subject",
-            'subject' => $subject
-        ]);
-    }
+    return view('admin.subject.index', [
+        'title' => "Subject",
+        'subjects' => $subjects
+    ]);
+}
+
+
 
     /**
      * Show the form for creating a new resource.
